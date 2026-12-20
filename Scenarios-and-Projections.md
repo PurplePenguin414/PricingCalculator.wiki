@@ -8,7 +8,7 @@ Three scenarios: **Current**, **Future**, and **Future with employees** (which a
 
 How many customers or how much revenue you need for the scenario to cover its costs.
 
-## Projections
+# Projections
 
 1, 3, 5 and 10 year projections from the chosen scenario.
 
