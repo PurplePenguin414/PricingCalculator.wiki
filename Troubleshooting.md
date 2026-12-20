@@ -1,15 +1,17 @@
-# I cannot create the account
+## The app exits at start
+`SESSION_SECRET` is not set. The log says "SESSION_SECRET is not set. Refusing to start."
 
-Sign-up only works on the first visit, and the password must be at least 12 characters. If an account already exists, log in instead.
+## I cannot create the account
+Sign-up is only open while there are no users, and the password must be at least 12 characters. Once an account exists, the sign-up route answers "Already set up", so log in instead.
 
-# Locked out
+## "Too many attempts. Try again in 10 minutes."
+The login allows 8 failed attempts per address in 10 minutes. The counter is held in memory, so restarting the app clears it.
 
-Restore from a backup, or remove the user from the database and visit the app again to create a new account, with the app stopped while you edit.
+## Numbers look too good
+Cost lines still at $0 (placeholders). The Dashboard lists them.
 
-# Numbers look too good
+## Totals do not match the old spreadsheet
+Compare the tax markup, tax set-aside and burden multiplier settings first.
 
-Check for cost lines still at $0. Unpriced tools and services make every scenario look cheaper than it is.
-
-# Totals do not match the old spreadsheet
-
-Compare the tax markup and the tax set-aside settings first; those are the most common differences.
+## A projection or breakeven shows n/a
+The plan's margin is zero or negative, so no number of customers covers the costs.
