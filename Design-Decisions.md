@@ -1,19 +1,25 @@
-# Replace the spreadsheet
+From the code, its comments and the build notes.
 
-A hand-built master plan went out of date every time pricing changed. Editable plans and scenarios in one place stay current.
+## Replace the spreadsheet
+The app replaces a hand-built master plan. Plans, prices, costs and scenarios are data you edit, and every figure is computed from them.
 
-# First-run account instead of a password in a file
+## A first-run account, not a password in a file
+The first visit creates the one account and then locks sign-up, so no password sits in `.env`, the repo or a chat. Only `SESSION_SECRET` is in `.env`.
 
-No password is written to `.env`, a README or a chat. You create the account yourself, and sign-up locks afterwards.
+## The tax markup and set-aside are settings
+They are editable settings, not constants. The seeded values are 6% and 30%.
 
-# Tax markup and set-aside are settings, not constants
+## Scenarios
+The old Current, Future and Future-with-employees sheets became three scenarios on one set of cost lines.
 
-They were hard-coded numbers in the old spreadsheet. They are editable so they can change with your situation.
+## Placeholders
+Unpriced items are flagged so the Dashboard can list them.
 
-# Scenarios over a single forecast
+## Sessions in the database
+Sessions are stored in the SQLite file with a 14-day expiry, so a restart does not log you out.
 
-Current, Future and Future with employees show how decisions change the picture.
+## Whitelisted API
+The data API only accepts the table and column names listed in `server.js`.
 
-# Backups use the database's own online backup
-
-A copy of a live SQLite file can be corrupt, so a dated `.backup` file is what gets backed up.
+## Backups use SQLite's online backup
+A copy of a live SQLite file can be inconsistent, so a dated `.backup` file is what gets backed up.
